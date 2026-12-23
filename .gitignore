@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local hardware data and backups
+backups/
+acpi/
+*.zip
+*.aml
+*.dsl
+.DS_Store
